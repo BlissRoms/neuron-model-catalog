@@ -113,8 +113,8 @@
     "supports_vision": true,
     "mmproj_url": "https://huggingface.co/ggml-org/gemma-4-E2B-it-GGUF/resolve/main/mmproj-gemma-4-E2B-it-Q8_0.gguf",
     "mmproj_file_name": "gemma4_e2b_mmproj_q8.gguf",
-    "mmproj_size_bytes": 557368064,
-    "mmproj_sha256": "9406f99c16d68cda4f1f0552192dcc99021ea1fc6d2fd50b1dc3ccf30d04b292",
+    "mmproj_size_bytes": 557368096,
+    "mmproj_sha256": "042cc2561806cd3b5cb5efb25cab76911e3100c43cc09d854904f921924b1429",
     "vision_max_tokens": 280
   },
   {
@@ -204,8 +204,8 @@
     "supports_vision": true,
     "mmproj_url": "https://huggingface.co/ggml-org/gemma-4-E4B-it-GGUF/resolve/main/mmproj-gemma-4-E4B-it-Q8_0.gguf",
     "mmproj_file_name": "gemma4_e4b_mmproj_q8.gguf",
-    "mmproj_size_bytes": 559874816,
-    "mmproj_sha256": "197f49a93027f9843772bd24a6a9e0be2a32a788de5a3def330e9c585d86edd1",
+    "mmproj_size_bytes": 559874848,
+    "mmproj_sha256": "9257f21a0f5358204b4a612cff83fad2e56412f4f607f0049331ce60c0cf9d34",
     "vision_max_tokens": 280
   },
   {
@@ -272,8 +272,8 @@
     "supports_vision": true,
     "mmproj_url": "https://huggingface.co/ggml-org/gemma-4-12B-it-GGUF/resolve/main/mmproj-gemma-4-12B-it-Q8_0.gguf",
     "mmproj_file_name": "gemma4_12b_mmproj_q8.gguf",
-    "mmproj_size_bytes": 158987616,
-    "mmproj_sha256": "59e62255435dda870e2d1de97cc031330b31a898bac12b38a182cecff9cd3738",
+    "mmproj_size_bytes": 158987648,
+    "mmproj_sha256": "6b1088334bda27d7f293dcf426c0efaf1f1f20b65415ea354b695dbed9a0d65d",
     "vision_max_tokens": 280
   },
   {
